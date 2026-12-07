@@ -3,7 +3,7 @@
 Project page for *SPECTRE: Skeleton Priority Estimation Conditioned on TAMP Refinement Evidence* by Jiacheng Xu,
 Yixuan Huang, and Tom Silver.
 
-Live at https://josephxu1234.github.io/SPECTRE-website/.
+Live at https://spectre-tamp.github.io/.
 
 The page is plain HTML and CSS served by GitHub Pages from the repository root (`.nojekyll` disables Jekyll).
 There is no build step.
